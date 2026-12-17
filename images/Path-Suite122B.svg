@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Triangle_Floor_Room_Highlights" data-name="Triangle Floor Room Highlights" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1890 1859.89">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #5ab7be;
+      }
+
+      .cls-2 {
+        stroke-dasharray: 0 0 9.39 9.39;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke: #5ab7be;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 0 0 10.1 10.1;
+      }
+    </style>
+  </defs>
+  <g id="First_Floor_Paths" data-name="First Floor Paths">
+    <g id="Suite_122B" data-name="Suite 122B">
+      <polyline class="cls-1" points="273.73 371.09 106.13 369.76 107.33 90 300.34 283.96"/>
+      <g>
+        <line class="cls-3" x1="398.11" y1="559.97" x2="398.11" y2="564.97"/>
+        <line class="cls-4" x1="398.13" y1="575.07" x2="399.55" y2="1438.54"/>
+        <line class="cls-3" x1="399.56" y1="1443.59" x2="399.57" y2="1448.59"/>
+      </g>
+      <g>
+        <line class="cls-3" x1="297.01" y1="343.16" x2="300.21" y2="347"/>
+        <line class="cls-2" x1="306.21" y1="354.23" x2="387.25" y2="451.76"/>
+        <line class="cls-3" x1="390.25" y1="455.37" x2="393.45" y2="459.21"/>
+      </g>
+    </g>
+  </g>
+</svg>

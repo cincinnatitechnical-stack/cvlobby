@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Triangle_Floor_Room_Highlights" data-name="Triangle Floor Room Highlights" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1890 1859.89">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a3d060;
+      }
+
+      .cls-2 {
+        stroke-dasharray: 0 0 10.45 10.45;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke: #a3d060;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 0 10;
+      }
+    </style>
+  </defs>
+  <g id="First_Floor_Paths" data-name="First Floor Paths">
+    <g id="Suite_122_afidence_" data-name="Suite 122 (afidence)">
+      <g>
+        <line class="cls-3" x1="399.57" y1="1448.59" x2="399.56" y2="1443.59"/>
+        <line class="cls-2" x1="399.56" y1="1433.14" x2="399.44" y2="1271.19"/>
+        <line class="cls-3" x1="399.44" y1="1265.97" x2="399.44" y2="1260.97"/>
+      </g>
+      <line class="cls-4" x1="364.49" y1="1258.15" x2="392.64" y2="1258"/>
+      <rect class="cls-1" x="105.33" y="1055.33" width="274.67" height="319.33"/>
+    </g>
+  </g>
+</svg>

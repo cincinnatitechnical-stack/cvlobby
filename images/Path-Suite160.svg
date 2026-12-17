@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Triangle_Floor_Room_Highlights"
+   data-name="Triangle Floor Room Highlights"
+   viewBox="0 0 1890 1859.89"
+   version="1.1"
+   sodipodi:docname="Path-Suite160.svg"
+   inkscape:version="1.4.2 (ebf0e94, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.7747149"
+     inkscape:cx="745.47185"
+     inkscape:cy="1267.5275"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Triangle_Floor_Room_Highlights" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .cls-1 {
+        fill: #045aae;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill: none;
+        stroke: #156dbc;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-3 {
+        stroke-dasharray: 0 0 10.42 10.42;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 0 0 10.04 10.04;
+      }
+
+      .cls-5 {
+        stroke-dasharray: 0 10;
+      }
+    </style>
+  </defs>
+  <polygon
+     class="cls-1"
+     points="591.16,1239.32 639,1239.32 639.45,1279.21 828.75,1279.21 828.16,1284.65 828.77,1451.46 1089.13,1451.46 1089.13,1520.2 1304.21,1519.8 1219.7,1523.01 1218.82,1601.49 1062.3,1601.05 1062.3,1635.19 1085.8,1634.75 1085.36,1678.2 1063.63,1678.64 1062.74,1769.54 1782.08,1769.21 652.17,635.79 476.58,812.7 420.72,810.49 421.6,963.46 590.09,963.9 "
+     id="polygon1"
+     style="fill:#5ab7be;fill-opacity:1" />
+  <polyline
+     class="cls-4"
+     points="444.07 1471.74 609.46 1471.74 1040.54 1471.74 1074.48 1494.3"
+     id="polyline1"
+     transform="matrix(0.85270945,0,0,-0.73455336,50.267573,2552.9032)"
+     style="stroke:#5ab7be;stroke-opacity:1" />
+</svg>

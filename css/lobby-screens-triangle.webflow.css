@@ -1,0 +1,866 @@
+.div-block {
+  height: 250px;
+  margin-top: 280px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.div-block.events {
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  right: 0px;
+  overflow: visible;
+  width: 100%;
+  height: 250px;
+  margin-top: 0px;
+}
+
+.text-block {
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  padding-top: 30px;
+  padding-bottom: 20px;
+  font-family: 'Open Sans', sans-serif;
+  color: #fff;
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+.text-block.address {
+  padding-top: 20px;
+  font-size: 20px;
+  letter-spacing: 6px;
+}
+
+.text-block.touch {
+  display: block;
+  width: 500px;
+  margin-top: 50px;
+  opacity: 0;
+  font-style: italic;
+  font-weight: 300;
+}
+
+.text-block.touch {
+  display: block;
+  width: 800px;
+  margin-top: 0px;
+  opacity: 1;
+  font-size: 90px;
+  line-height: 100px;
+  font-style: normal;
+  font-weight: 300;
+  text-align: center;
+}
+
+.image {
+  display: block;
+  margin-top: 10px;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.bottomnav {
+  display: none;
+}
+
+.image-2 {
+  margin: 35px;
+}
+
+.text-block-2 {
+  display: block;
+  margin: 20px auto 6px;
+  font-family: 'Open Sans', sans-serif;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.link-block {
+  width: 120px;
+  height: 120px;
+  float: right;
+  text-decoration: none;
+}
+
+.link-block.w--current {
+  position: static;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  display: inline-block;
+  width: 120px;
+  height: 120px;
+  float: right;
+  text-decoration: none;
+}
+
+.image-3 {
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.body {
+  overflow: hidden;
+  background-color: #000;
+}
+
+.body.layout {
+  background-color: #363636;
+}
+
+.html-embed {
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  z-index: -10;
+  overflow: hidden;
+  border: 0px none #000;
+  background-color: #000;
+}
+
+.html-embed-2 {
+  overflow: hidden;
+  margin-top: 70px;
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.div-block-2 {
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  z-index: -10;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  background-image: url('../images/5412-Triangle-Darker-Blurred.jpg');
+  background-position: 50% 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.text-block-3 {
+  position: static;
+  top: 140px;
+  height: 120px;
+  margin-top: 10px;
+  padding-top: 60px;
+  font-family: 'Open Sans', sans-serif;
+  color: #fff;
+  font-size: 80px;
+  line-height: auto;
+  font-weight: 300;
+  text-align: center;
+  text-shadow: 1px 1px 3px #000;
+}
+
+.text-block-3.subtext {
+  height: 50px;
+  padding-top: 10px;
+  font-size: 24px;
+  font-weight: 300;
+}
+
+.floor-diagram {
+  position: fixed;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/5412-1st-Floor-Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.button {
+  display: block;
+  width: 100%;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border: 1px none #fff;
+  border-radius: 4px;
+  background-color: #015a85;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  color: hsla(0, 0%, 100%, 0.5);
+  font-size: 24px;
+  line-height: 26px;
+  font-weight: 300;
+  text-align: center;
+}
+
+.button.w--current {
+  display: block;
+  width: 100%;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border: 1px none #fff;
+  border-radius: 4px;
+  background-color: #0093d0;
+  background-image: linear-gradient(0deg, #005984, #70cde2);
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  font-family: 'Open Sans', sans-serif;
+  color: #fff;
+  font-size: 24px;
+  line-height: 26px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.div-block-3 {
+  position: fixed;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  display: block;
+}
+
+.div-block-4 {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.div-block-5 {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.secondary-nav {
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  z-index: 30;
+  display: block;
+  width: 100%;
+  margin-right: auto;
+  margin-bottom: 120px;
+  margin-left: auto;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.secondary-nav.floor1 {
+  margin-bottom: 120px;
+}
+
+.secondary-nav._3rdfloor {
+  display: block;
+  margin-bottom: 620px;
+}
+
+.secondary-nav._4thfloor {
+  margin-bottom: 430px;
+}
+
+.container {
+  margin-top: 20px;
+  border-radius: 20px;
+  background-color: #fff;
+}
+
+.container.logos {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 0px;
+  background-color: transparent;
+}
+
+.container.logos.hide {
+  display: none;
+}
+
+.row {
+  display: block;
+  padding-bottom: 15px;
+}
+
+.row-2 {
+  padding-bottom: 20px;
+}
+
+.floor-diagram2 {
+  position: fixed;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/5412-2nd-Floor_Triangle-9-27.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.floornav {
+  margin-top: 15px;
+  padding-right: 10px;
+  padding-left: 10px;
+  background-color: transparent;
+}
+
+.tenant1 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite100.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant2 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite110.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant3 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite120.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant4 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite122.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant5 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite122B.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.floor-diagram-halls {
+  position: fixed;
+  z-index: -10;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/1st-Halls_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.floor-diagram2-halls {
+  position: fixed;
+  z-index: -10;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/2nd-Halls_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant7 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Tenant_Intellicasting-Path_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant8 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Tenant_Lantek-Path_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant9 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Tenant_iTSpeex-Path_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant10 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Tenant_WarrenCounty-Path_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant11 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Tenant_LGHG-Path.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant12 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Tenant_Clarigent-Path_Triangle_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenant13 {
+  position: fixed;
+  display: block;
+  width: 100%;
+  height: 1000px;
+  margin-top: 350px;
+}
+
+.tenant6 {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite125.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.floor-diagram3 {
+  position: fixed;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/5412-3rd-Floor_Triangle2019_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.floor-diagram3-halls {
+  position: fixed;
+  z-index: -10;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/3rd-Halls_Triangle2019_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.floor-diagram4 {
+  position: fixed;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/5412-4th-Floor_TriangleL3.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.floor-diagram4-halls {
+  position: fixed;
+  z-index: -10;
+  display: block;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+}
+
+.text-block-4 {
+  font-family: 'Open Sans', sans-serif;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 300;
+  text-align: center;
+}
+
+.html-embed-3 {
+  position: fixed;
+  top: 0px;
+  z-index: -20;
+  width: 100%;
+  height: 100%;
+}
+
+.div-block-7 {
+  position: fixed;
+  top: 0px;
+  z-index: 20;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.link-block-6 {
+  position: fixed;
+  top: 0px;
+  z-index: 20;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.html-embed-4 {
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  overflow: hidden;
+  width: 100%;
+  padding-right: 20px;
+  padding-left: 20px;
+  border-style: none;
+}
+
+.logo-top {
+  position: fixed;
+  display: block;
+  width: 100%;
+  margin-top: 100px;
+  margin-right: auto;
+  margin-left: auto;
+  opacity: 0;
+}
+
+.touchscreen {
+  position: fixed;
+  display: block;
+  width: 100%;
+  margin-top: 800px;
+  margin-right: auto;
+  margin-left: auto;
+  opacity: 0;
+}
+
+.tenantremedi {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite160.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.bottompad {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.tenant12-shinko {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Tenant_Shinko-Path_Triangle.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.tenanttimbelo {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 900px;
+  margin-top: 300px;
+  background-image: url('../images/Path-Suite150.svg');
+  background-position: 50% 50%;
+  background-size: 1000px 900px;
+  background-repeat: no-repeat;
+}
+
+.div-block-8 {
+  height: 40px;
+}
+
+.text-block-5 {
+  position: static;
+  display: block;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.text-block-5.hide {
+  display: none;
+}
+
+.link-block-7 {
+  position: relative;
+  display: block;
+  width: 300px;
+  height: 100px;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.link-block-7.shadow {
+  height: 130px;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  text-decoration: none;
+}
+
+.link-block-8 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+
+.link-block-8.shadow {
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-9 {
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.link-block-9.shadow {
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-10 {
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.link-block-10.shadow {
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-11 {
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.link-block-11.shadow {
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-12 {
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.link-block-12.shadow {
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-13 {
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.link-block-13.shadow {
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-14 {
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.link-block-14.shadow {
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.div-block-9 {
+  position: absolute;
+  left: auto;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  width: 30px;
+  height: 100px;
+}
+
+.text-block-6 {
+  position: static;
+  left: auto;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  display: block;
+  width: 100px;
+  height: 30px;
+  flex-direction: row;
+  color: #000;
+  font-weight: 400;
+  text-align: center;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.text-block-7 {
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+}
+
+.columns {
+  padding-top: 10px;
+}
+
+.div-block-10 {
+  height: 30px;
+  border-style: none;
+  border-width: 1px;
+  border-color: rgba(0, 0, 0, 0.6);
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  background-color: #e0e0e0;
+}
+
+.text-block-8 {
+  padding-top: 3px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+  text-decoration: none;
+}
+
+.link-block-15 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-16 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-17 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-18 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-19 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-20 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-21 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.link-block-22 {
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px 4px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+html.w-mod-js *[data-ix="displaynoneonload"] {
+  display: none;
+}
+
+html.w-mod-js *[data-ix="loading"] {
+  opacity: 0;
+}
+

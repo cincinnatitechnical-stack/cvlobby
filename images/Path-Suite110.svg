@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Triangle_Floor_Room_Highlights" data-name="Triangle Floor Room Highlights" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1890 1859.89">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #00995b;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke: #00995b;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-3 {
+        stroke-dasharray: 0 0 10.08 10.08;
+      }
+    </style>
+  </defs>
+  <g id="First_Floor_Paths" data-name="First Floor Paths">
+    <g id="Suite_110_Eaglebridge" data-name="Suite 110 Eaglebridge">
+      <polygon class="cls-1" points="972.33 1675.33 973.33 1769 831.33 1768 831.33 1495.33 1020 1495.33 1021.33 1675.33 972.33 1675.33"/>
+      <g>
+        <line class="cls-2" x1="912.33" y1="1494" x2="912.41" y2="1489"/>
+        <polyline class="cls-2" points="912.59 1476.74 912.67 1471.74 907.67 1471.74"/>
+        <line class="cls-3" x1="897.59" y1="1471.74" x2="439.07" y2="1471.74"/>
+        <line class="cls-2" x1="434.03" y1="1471.74" x2="429.03" y2="1471.74"/>
+      </g>
+    </g>
+  </g>
+</svg>
